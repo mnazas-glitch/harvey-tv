@@ -30,6 +30,7 @@ body{position:fixed;top:0;left:0;right:0;bottom:0;overflow:hidden;background:#05
 .velo{position:absolute;top:0;left:0;right:0;bottom:0;
   background:linear-gradient(90deg,rgba(5,8,10,.95) 0%,rgba(5,8,10,.88) 38%,rgba(5,8,10,.34) 66%,rgba(5,8,10,.08) 100%),
              linear-gradient(0deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,0) 20%)}
+.velo.noche{background:radial-gradient(circle at 88% 30%,rgba(255,176,74,0.75) 0,rgba(255,176,74,0.41) 4.9%,rgba(255,176,74,0) 7%),radial-gradient(circle at 76% 52%,rgba(0,210,255,0.5) 0,rgba(0,210,255,0.28) 7.0%,rgba(0,210,255,0) 10%),radial-gradient(circle at 95% 62%,rgba(196,92,255,0.5) 0,rgba(196,92,255,0.28) 8.4%,rgba(196,92,255,0) 12%),radial-gradient(circle at 68% 24%,rgba(196,92,255,0.6) 0,rgba(196,92,255,0.33) 3.5%,rgba(196,92,255,0) 5%),radial-gradient(circle at 82% 80%,rgba(255,176,74,0.5) 0,rgba(255,176,74,0.28) 5.6%,rgba(255,176,74,0) 8%),radial-gradient(circle at 62% 72%,rgba(0,210,255,0.45) 0,rgba(0,210,255,0.25) 4.2%,rgba(0,210,255,0) 6%),radial-gradient(circle at 97% 12%,rgba(0,210,255,0.5) 0,rgba(0,210,255,0.28) 4.2%,rgba(0,210,255,0) 6%),radial-gradient(circle at 72% 88%,rgba(196,92,255,0.4) 0,rgba(196,92,255,0.22) 3.5%,rgba(196,92,255,0) 5%),linear-gradient(110deg,#05080a 40%,#0d1030 75%,#1b1038 100%)}
 .velo.verde{background:linear-gradient(120deg,#05080a 25%,#0b2a24 65%,#14604c 100%)}
 .velo.portada{background:linear-gradient(180deg,rgba(5,8,10,.62) 0%,rgba(5,8,10,.34) 26%,rgba(5,8,10,0) 44%,rgba(5,8,10,0) 58%,rgba(5,8,10,.86) 76%,rgba(5,8,10,.96) 100%)}
 #marco{position:absolute;top:50%;left:50%;width:19.2rem;height:10.8rem;margin:-5.4rem 0 0 -9.6rem}
@@ -86,7 +87,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
 #pie{position:absolute;left:1rem;right:1rem;bottom:.36rem;height:.8rem;line-height:.4rem;font-size:.31rem;color:#e8f3ff}
 #pie .en{font-size:.28rem}
 #puntos{position:absolute;right:0;top:.1rem}
-#puntos button{width:.43rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
+#puntos button{width:.41rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
 #puntos i{display:block;width:.2rem;height:.2rem;margin:0 auto;border-radius:50%;background:#e8f3ff;opacity:.45}
 #puntos button.on i{background:#00d2ff;opacity:1;width:.32rem;height:.32rem}
 </style>
@@ -231,6 +232,14 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <div class="fila corta"><b>3</b><p>Búsquelos por su nombre en Google Maps y confirme el horario.</p><p class="en">Look them up by name on Google Maps and check opening hours.</p></div>
   </section>
 
+  <section class="p cuatro" data-noche="1">
+    <h2>David de noche</h2><p class="en">Nightlife in David</p>
+    <div class="fila"><b>1</b><p>Hotel Ciudad de David: rooftop para tomar algo.</p><p class="en">Rooftop drinks, downtown.</p></div>
+    <div class="fila"><b>2</b><p>Omnia: discoteca, en El Terronal.</p><p class="en">Nightclub, in the El Terronal area.</p></div>
+    <div class="fila"><b>3</b><p>Hoops: bar para ir con amigos.</p><p class="en">A bar to hang out with friends.</p></div>
+    <div class="fila"><b>4</b><p>La Bolera Chiriquí: bolos y bar. Si toma, regrese en Uber.</p><p class="en">Bowling, food and drinks. If you drink, ride back with Uber or InDrive.</p></div>
+  </section>
+
   <section class="p" data-foto="jardin" data-tenue="1">
     <h2>Atención médica</h2><p class="en">Medical care in David</p>
     <p class="datos"><span class="n">Emergencias / Emergencies: 911</span></p>
@@ -280,7 +289,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     }
     mini(); pinta();
     var c=ps[n].getAttribute('data-credito')||'';
-    document.querySelector('.velo').className='velo '+(ps[n].getAttribute('data-verde')?'verde':ps[n].getAttribute('data-velo')||'');
+    document.querySelector('.velo').className='velo '+(ps[n].getAttribute('data-noche')?'noche':ps[n].getAttribute('data-verde')?'verde':ps[n].getAttribute('data-velo')||'');
     document.getElementById('marca').className=document.getElementById('hora').className=n===0?'no':'';
     cr.textContent=c; cr.style.display=c?'block':'none';
     // Corre el conjunto unos píxeles en cada página para no marcar la pantalla.
