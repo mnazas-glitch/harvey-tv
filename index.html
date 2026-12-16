@@ -43,7 +43,7 @@ body{position:fixed;top:0;left:0;right:0;bottom:0;overflow:hidden;background:#05
 h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600}
 h1{font-size:2.35rem;line-height:1;white-space:nowrap;margin:-1.3rem 0 0 -.08rem;text-shadow:0 .03rem .3rem rgba(5,8,10,.6)}
 #saludo{font-size:.86rem;line-height:1.2;margin-top:.12rem;color:#e8f3ff;text-shadow:0 .02rem .16rem rgba(5,8,10,.95)}
-#abajo{position:absolute;left:0;right:5rem;bottom:-.35rem}
+#abajo{position:absolute;left:0;right:5rem;bottom:-.12rem}
 #abajo .intro{max-width:13rem;font-size:.44rem;margin-top:0}
 #abajo .intro.en{font-size:.36rem;margin-top:.08rem}
 h2{font-size:.94rem;line-height:1.08;max-width:12rem}
@@ -75,9 +75,10 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
 .wd strong{display:block;font-size:.74rem;line-height:1.25;font-weight:600}
 #credito{position:absolute;right:3.5rem;bottom:1.12rem;font-size:.22rem;color:#e8f3ff;padding:.04rem .14rem;
   background:rgba(5,8,10,.66);border-radius:.08rem}
-#pie{position:absolute;left:1rem;right:1rem;bottom:.5rem;height:.5rem;line-height:.5rem;font-size:.27rem;color:#b4c4d6}
-#puntos{position:absolute;right:0;top:0}
-#puntos button{width:.56rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
+#pie{position:absolute;left:1rem;right:1rem;bottom:.36rem;height:.8rem;line-height:.4rem;font-size:.31rem;color:#e8f3ff}
+#pie .en{font-size:.28rem}
+#puntos{position:absolute;right:0;top:.1rem}
+#puntos button{width:.5rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
 #puntos i{display:block;width:.2rem;height:.2rem;margin:0 auto;border-radius:50%;background:#e8f3ff;opacity:.45}
 #puntos button.on i{background:#00d2ff;opacity:1;width:.32rem;height:.32rem}
 </style>
@@ -187,6 +188,14 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <div class="fila corta"><b>3</b><p>Búsquelos por su nombre en Google Maps y confirme el horario.</p><p class="en">Look them up by name on Google Maps and check opening hours.</p></div>
   </section>
 
+  <section class="p" data-foto="jardin" data-tenue="1">
+    <h2>Atención médica</h2><p class="en">Medical care in David</p>
+    <p class="datos"><span class="n">Emergencias / Emergencies: 911</span></p>
+    <div class="fila"><b>1</b><p>Hospital Mae Lewis: privado, urgencias 24 horas. Tel. 775-4616</p><p class="en">Private, 24-hour ER, on the Interamericana highway.</p></div>
+    <div class="fila"><b>2</b><p>Hospital Chiriquí: privado, urgencias 24 horas. Tel. 774-0128</p><p class="en">Private, 24-hour ER, in downtown David.</p></div>
+    <div class="fila"><b>3</b><p>Hospital Regional Rafael Hernández: público (CSS).</p><p class="en">Public regional hospital, run by Social Security.</p></div>
+  </section>
+
   <section class="p" data-foto="david" data-tenue="1" data-credito="Foto: Moto-gundy, CC BY-SA 3.0">
     <h2>Para resolver</h2><p class="en">Good to know</p>
     <div class="fila"><b>1</b><p>Para moverse: Uber e InDrive.</p><p class="en">Getting around: Uber and InDrive.</p></div>
@@ -203,7 +212,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
 
   <div id="mini" class="no"></div>
   <span id="credito"></span>
-  <div id="pie"><span id="puntos"></span></div>
+  <div id="pie"><p>¿Dudas? Estamos a sus órdenes en el chat de Airbnb.</p><p class="en">Questions? Message us anytime on Airbnb.</p><span id="puntos"></span></div>
 </div>
 
 <script src="wifi_cifrado.js"></script>
