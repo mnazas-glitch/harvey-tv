@@ -368,6 +368,8 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
   }
   function saludo(){
     var s=''; try{s=decodeURIComponent(location.hash.slice(1).split('/')[0]).slice(0,24);}catch(e){}
+    // #Val saluda a «Val y compañía»; #Ana y Luis se deja igual; #Ana! saluda solo a Ana.
+    if(/!$/.test(s)) s=s.slice(0,-1); else if(s&&s.indexOf(' y ')<0) s+=' y compañía';
     document.getElementById('saludo').textContent=s?'Bienvenidos, '+s:'Bienvenidos';
   }
   for(i=0;i<ps.length;i++) prepara(i);
