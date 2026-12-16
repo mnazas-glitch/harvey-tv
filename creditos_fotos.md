@@ -1,7 +1,7 @@
 # Créditos de las fotos
 
 casa, patio, sala y jardin: fotos propias, del anuncio de Harvey House.
-pameda y amanecer: enviadas por el anfitrión el 16-dic-2026.
+pameda, amanecer y arbol: fotos del anfitrión, enviadas el 16-dic-2026.
 Las demás son de Wikimedia Commons, recortadas a 16:9 y con ajuste de tono y luz.
 
 | Archivo | Autor | Licencia | Título en Commons |
