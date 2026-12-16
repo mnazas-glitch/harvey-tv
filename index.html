@@ -24,12 +24,13 @@ body{position:fixed;top:0;left:0;right:0;bottom:0;overflow:hidden;background:#05
   font-family:Plex,"LG Smart UI","Segoe UI",Roboto,Arial,sans-serif}
 .foto{position:absolute;top:0;left:0;right:0;bottom:0;background-size:cover;background-position:center;
   opacity:0;transition:opacity 1.2s}
-.foto.on{opacity:1;animation:acercar 18s ease-out forwards}
-@keyframes acercar{from{transform:scale(1.07)}to{transform:scale(1)}}
+.foto.on{opacity:1;animation:acercar 19s linear forwards}
+@keyframes acercar{from{transform:scale(1)}to{transform:scale(1.2)}}
 .foto.tenue.on{opacity:.5}
 .velo{position:absolute;top:0;left:0;right:0;bottom:0;
   background:linear-gradient(90deg,rgba(5,8,10,.95) 0%,rgba(5,8,10,.88) 38%,rgba(5,8,10,.34) 66%,rgba(5,8,10,.08) 100%),
              linear-gradient(0deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,0) 20%)}
+.velo.verde{background:linear-gradient(120deg,#05080a 25%,#0b2a24 65%,#14604c 100%)}
 .velo.portada{background:linear-gradient(180deg,rgba(5,8,10,.62) 0%,rgba(5,8,10,.34) 26%,rgba(5,8,10,0) 44%,rgba(5,8,10,0) 58%,rgba(5,8,10,.86) 76%,rgba(5,8,10,.96) 100%)}
 #marco{position:absolute;top:50%;left:50%;width:19.2rem;height:10.8rem;margin:-5.4rem 0 0 -9.6rem}
 #cab{position:absolute;top:.5rem;left:1rem;right:1rem;height:.9rem;line-height:.9rem}
@@ -82,7 +83,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
 #pie{position:absolute;left:1rem;right:1rem;bottom:.36rem;height:.8rem;line-height:.4rem;font-size:.31rem;color:#e8f3ff}
 #pie .en{font-size:.28rem}
 #puntos{position:absolute;right:0;top:.1rem}
-#puntos button{width:.45rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
+#puntos button{width:.43rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
 #puntos i{display:block;width:.2rem;height:.2rem;margin:0 auto;border-radius:50%;background:#e8f3ff;opacity:.45}
 #puntos button.on i{background:#00d2ff;opacity:1;width:.32rem;height:.32rem}
 </style>
@@ -130,7 +131,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <p class="intro en">David's main square. <span class="navidad">In December, go at night to see the Christmas lights. </span>San José Cathedral (4.2) and its stone tower are nearby.</p>
   </section>
 
-  <section class="p lugar" data-foto="catedral" data-tenue="1" data-credito="Foto: catedral de David, Ibis Rodriguez, CC BY-SA 3.0">
+  <section class="p lugar" data-verde="1">
     <h2>Parque Metropolitano</h2><p class="en">PAMEDA, the city's big green park</p>
     <p class="datos"><span>5:00 a. m. a 7:00 p. m.</span><span>En la ciudad / In town</span></p>
     <p class="intro">Unas 40 hectáreas con senderos, mirador, canchas, juegos infantiles y zona para mascotas. Vaya temprano o al final de la tarde, que hay menos sol.</p>
@@ -181,9 +182,16 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <p class="intro en">The river runs between rock walls and forms natural pools. Quieter on weekdays. Stay out if the river is high.</p>
   </section>
 
+  <section class="p lugar" data-foto="bocabrava" data-credito="Foto: Lbobbe, CC BY-SA 3.0">
+    <h2>Boca Chica</h2><p class="en">Gateway to the islands</p>
+    <p class="datos"><span>1 h 15 min en auto / by car</span></p>
+    <p class="intro">Pueblo de pescadores frente a la isla Boca Brava, con vistas al golfo. Desde aquí salen los paseos en lancha, la pesca y el avistamiento de ballenas en temporada.</p>
+    <p class="intro en">A fishing village facing Boca Brava island. Boat trips, fishing and seasonal whale watching leave from here.</p>
+  </section>
+
   <section class="p lugar" data-foto="bolanos" data-credito="Foto: Mónica Mora, CC BY-SA 2.0">
     <h2>Islas del Golfo de Chiriquí</h2><p class="en">Islands, white sand and snorkeling</p>
-    <p class="datos"><span>1 h 15 min a Boca Chica + lancha / plus boat</span></p>
+    <p class="datos"><span>En lancha desde Boca Chica / By boat</span></p>
     <p class="intro">Desde Boca Chica salen lanchas a islas como Bolaños, en el parque nacional marino. Lleve agua, comida y protector solar.</p>
     <p class="intro en">Boats leave Boca Chica for islands like Bolaños, in the marine national park. Bring water, food and sunscreen.</p>
   </section>
@@ -195,11 +203,11 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <p class="intro en">A long, open Pacific beach, ideal for sunsets. The surf can be strong, so swim with care.</p>
   </section>
 
-  <section class="p lugar" data-foto="lajas" data-credito="Foto: Ayaita, CC BY-SA 3.0">
-    <h2>Playa Las Lajas</h2><p class="en">Miles of sand and palm trees</p>
+  <section class="p lugar" data-foto="lajas" data-credito="Foto: Arbre Évolution, CC BY-SA 2.0">
+    <h2>Playa Las Lajas</h2><p class="en">A beach that never seems to end</p>
     <p class="datos"><span>1 h a 1 h 30 min en auto / by car</span></p>
-    <p class="intro">Playa muy extensa, con palmeras y ranchos para comer frente al mar. Está al este de David: salga temprano y pase allá el día.</p>
-    <p class="intro en">A very long beach with palm trees and casual places to eat by the sea. It is east of David: leave early and make a day of it.</p>
+    <p class="intro">Kilómetros de arena para caminar sin ver el final, con un atardecer que vale la pena. Está al este de David: salga temprano y pase el día.</p>
+    <p class="intro en">Miles of open sand to walk, and beautiful sunsets. It is east of David: leave early and make a day of it.</p>
   </section>
 
   <section class="p" data-foto="pulpo" data-credito="Foto ilustrativa: pelican, CC BY-SA 2.0">
@@ -224,7 +232,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <div class="fila"><b>3</b><p>Hospital Regional Rafael Hernández: público (CSS).</p><p class="en">Public regional hospital, run by Social Security.</p></div>
   </section>
 
-  <section class="p cuatro" data-foto="lajas" data-tenue="1" data-credito="Foto: Ayaita, CC BY-SA 3.0">
+  <section class="p cuatro" data-foto="lajas" data-tenue="1" data-credito="Foto: Arbre Évolution, CC BY-SA 2.0">
     <h2>Para resolver</h2><p class="en">Good to know</p>
     <div class="fila"><b>1</b><p>Para moverse: Uber e InDrive.</p><p class="en">Getting around: Uber and InDrive.</p></div>
     <div class="fila"><b>2</b><p>Comida, supermercado y farmacia a domicilio: app PedidosYa.</p><p class="en">Food, grocery and pharmacy delivery: PedidosYa app.</p></div>
@@ -265,7 +273,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     }
     mini(); pinta();
     var c=ps[n].getAttribute('data-credito')||'';
-    document.querySelector('.velo').className='velo '+(ps[n].getAttribute('data-velo')||'');
+    document.querySelector('.velo').className='velo '+(ps[n].getAttribute('data-verde')?'verde':ps[n].getAttribute('data-velo')||'');
     document.getElementById('marca').className=document.getElementById('hora').className=n===0?'no':'';
     cr.textContent=c; cr.style.display=c?'block':'none';
     // Corre el conjunto unos píxeles en cada página para no marcar la pantalla.

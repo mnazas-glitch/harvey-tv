@@ -15,7 +15,8 @@ Las demás son de Wikimedia Commons, recortadas a 16:9 y con ajuste de tono y lu
 | cangilones.jpg | Ken Mayer | CC BY 2.0 | Cangilones de Gualaca.jpg |
 | bolanos.jpg | Mónica Mora | CC BY-SA 2.0 | Isla Bolaños Chiriquí Province.jpg |
 | barqueta.jpg | Héctor Ruíz Palma | CC BY-SA 3.0 | Atardecer La Mochila.jpg |
-| lajas.jpg | Ayaita | CC BY-SA 3.0 | LasLajasBeachPanama.jpg |
+| lajas.jpg | Arbre Évolution | CC BY-SA 2.0 | PLAYA LAS LAJAS, https://www.flickr.com/photos/21980091@N07/4317477178 |
+| bocabrava.jpg | Lbobbe | CC BY-SA 3.0 | Isla Boca Brava Panama.jpg |
 | pulpo.jpg (ilustrativa) | pelican, Tokio | CC BY-SA 2.0 | Grilled octopus (7770285890).jpg |
 | pizza.jpg (ilustrativa) | Rjcastillo | CC BY-SA 4.0 | Pizza Tradición Napolitana.jpg |
 
