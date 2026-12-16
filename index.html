@@ -56,6 +56,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
   background:#00d2ff;color:#031014;text-align:center;font-size:.38rem}
 .fila p{font-size:.45rem;line-height:1.28}
 .fila p.en{font-size:.35rem;margin-top:.05rem}
+.fila.corta{max-width:10.4rem}
 .datos{margin-top:.42rem;font-size:.42rem;line-height:.7rem}
 .datos span{display:inline-block;margin-right:.3rem;padding:0 .28rem;border-radius:.14rem;background:#0f171f;
   border:1px solid rgba(0,210,255,.45)}
@@ -66,16 +67,19 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
 #qr svg{display:block;width:5.8rem;height:5.8rem}
 #wifi .intro{font-size:.44rem;margin-top:.35rem}
 #wifi .intro.en{font-size:.36rem;margin-top:.12rem}
+#mini{position:absolute;right:1rem;bottom:1.12rem;width:2.3rem;padding:.08rem 0 0;border-radius:.14rem;background:#fff;color:#05080a;text-align:center;font-size:.34rem;font-weight:600;line-height:.4rem}
+#mini svg{display:block;width:2.3rem;height:2.3rem;margin-top:-.1rem}
+#mini.no{display:none}
 .wd{margin-top:.34rem}
 .wd i{display:block;font-style:normal;font-size:.36rem;color:#b4c4d6}
 .wd strong{display:block;font-size:.74rem;line-height:1.25;font-weight:600}
-#credito{position:absolute;right:1rem;bottom:1.12rem;font-size:.22rem;color:#e8f3ff;padding:.04rem .14rem;
+#credito{position:absolute;right:3.5rem;bottom:1.12rem;font-size:.22rem;color:#e8f3ff;padding:.04rem .14rem;
   background:rgba(5,8,10,.66);border-radius:.08rem}
 #pie{position:absolute;left:1rem;right:1rem;bottom:.5rem;height:.5rem;line-height:.5rem;font-size:.27rem;color:#b4c4d6}
 #puntos{position:absolute;right:0;top:0}
-#puntos button{width:.44rem;height:.5rem;border:0;background:none;cursor:pointer;vertical-align:top}
-#puntos i{display:block;width:.15rem;height:.15rem;margin:0 auto;border-radius:50%;background:#e8f3ff;opacity:.45}
-#puntos button.on i{background:#00d2ff;opacity:1;width:.26rem;height:.26rem}
+#puntos button{width:.56rem;height:.6rem;border:0;background:none;cursor:pointer;vertical-align:top}
+#puntos i{display:block;width:.2rem;height:.2rem;margin:0 auto;border-radius:50%;background:#e8f3ff;opacity:.45}
+#puntos button.on i{background:#00d2ff;opacity:1;width:.32rem;height:.32rem}
 </style>
 </head>
 <body>
@@ -127,11 +131,18 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <p class="intro en">A mountain town among coffee farms. The rating is for Boquete Bees and Butterflies. Finca Lérida (4.5) is also a favorite.</p>
   </section>
 
-  <section class="p lugar" data-foto="baru" data-credito="Foto: Sachagriffin, CC BY-SA 3.0">
+  <section class="p lugar" data-foto="baru" data-credito="Foto: FranHogan, CC BY-SA 4.0">
     <h2>Volcán Barú</h2><p class="en">The highest point in Panama</p>
     <p class="datos"><span class="n">4.4 de 5 en Tripadvisor</span><span>Día completo / Full day</span></p>
-    <p class="intro">Parque nacional con la cima más alta del país. Vaya con guía, a pie o en 4x4. Otra opción es el sendero Los Quetzales (4.4).</p>
-    <p class="intro en">National park with the country's highest summit. Go with a guide, on foot or by 4x4. Los Quetzales trail (4.4) is another option.</p>
+    <p class="intro">Parque nacional con la cima más alta del país. En sus faldas está el sendero Los Quetzales (4.4), para caminar entre bosque nuboso.</p>
+    <p class="intro en">National park with the country's highest summit. Los Quetzales trail (4.4) crosses the cloud forest on its slopes.</p>
+  </section>
+
+  <section class="p lugar" data-foto="cima" data-credito="Foto: Ariel Rodriguez-Vargas, CC BY-SA 3.0">
+    <h2>Desde la cima del Barú</h2><p class="en">Two oceans on a clear day</p>
+    <p class="datos"><span>3,475 m</span><span>Con guía, a pie o en 4x4 / Guided</span></p>
+    <p class="intro">En una mañana despejada se alcanzan a ver el Pacífico y el Caribe. Se sube de madrugada para llegar al amanecer. Lleve abrigo.</p>
+    <p class="intro en">On a clear morning you can see both the Pacific and the Caribbean. Tours leave before dawn to catch the sunrise. Bring a warm jacket.</p>
   </section>
 
   <section class="p lugar" data-foto="cangilones" data-credito="Foto: Ken Mayer, CC BY 2.0">
@@ -148,11 +159,32 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <p class="intro en">Boats leave Boca Chica for islands like Bolaños, in the marine national park. Bring water, food and sunscreen.</p>
   </section>
 
-  <section class="p lugar" data-foto="mochila" data-credito="Foto: Héctor Ruíz Palma, CC BY-SA 3.0">
+  <section class="p lugar" data-foto="barqueta" data-credito="Foto: Héctor Ruíz Palma, CC BY-SA 3.0">
     <h2>Playa La Barqueta</h2><p class="en">A Pacific beach, best at sunset</p>
     <p class="datos"><span class="n">4.0 de 5 en Tripadvisor</span><span>A unos 30 km / About 30 km</span></p>
     <p class="intro">Playa larga y abierta del Pacífico, ideal para ver el atardecer. El oleaje puede ser fuerte: báñese con cuidado.</p>
     <p class="intro en">A long, open Pacific beach, ideal for sunsets. The surf can be strong, so swim with care.</p>
+  </section>
+
+  <section class="p lugar" data-foto="lajas" data-credito="Foto: Ayaita, CC BY-SA 3.0">
+    <h2>Playa Las Lajas</h2><p class="en">Miles of sand and palm trees</p>
+    <p class="datos"><span>1 h a 1 h 30 min en auto / by car</span></p>
+    <p class="intro">Playa muy extensa, con palmeras y ranchos para comer frente al mar. Está al este de David: salga temprano y pase allá el día.</p>
+    <p class="intro en">A very long beach with palm trees and casual places to eat by the sea. It is east of David: leave early and make a day of it.</p>
+  </section>
+
+  <section class="p" data-foto="pulpo" data-credito="Foto ilustrativa: pelican, CC BY-SA 2.0">
+    <h2>Dónde comer</h2><p class="en">Our favorite restaurants in David</p>
+    <div class="fila corta"><b>1</b><p>BEEF: cortes de carne.</p><p class="en">Steaks and grilled meats.</p></div>
+    <div class="fila corta"><b>2</b><p>Nación Sushi: sushi y cocina asiática.</p><p class="en">Sushi and Asian dishes.</p></div>
+    <div class="fila corta"><b>3</b><p>Don Chalo: mariscos. Pida el pulpo al carbón.</p><p class="en">Seafood. Order the charcoal-grilled octopus.</p></div>
+  </section>
+
+  <section class="p" data-foto="pizza" data-credito="Foto ilustrativa: Rjcastillo, CC BY-SA 4.0">
+    <h2>Pizza, café y dulces</h2><p class="en">Pizza, coffee and something sweet</p>
+    <div class="fila corta"><b>1</b><p>Málabar Café: desayunos y dulces.</p><p class="en">Breakfast, pastries and coffee.</p></div>
+    <div class="fila corta"><b>2</b><p>Barrio Pizza: pizza para compartir.</p><p class="en">Pizza to share.</p></div>
+    <div class="fila corta"><b>3</b><p>Búsquelos por su nombre en Google Maps y confirme el horario.</p><p class="en">Look them up by name on Google Maps and check opening hours.</p></div>
   </section>
 
   <section class="p" data-foto="david" data-tenue="1" data-credito="Foto: Moto-gundy, CC BY-SA 3.0">
@@ -169,8 +201,9 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     <div class="fila"><b>3</b><p>Cierre el candado del portón del estacionamiento.</p><p class="en">Close the padlock on the parking gate.</p></div>
   </section>
 
+  <div id="mini" class="no"></div>
   <span id="credito"></span>
-  <div id="pie">Flechas izquierda y derecha para cambiar de página / Left and right arrows to change page<span id="puntos"></span></div>
+  <div id="pie"><span id="puntos"></span></div>
 </div>
 
 <script src="wifi_cifrado.js"></script>
@@ -182,6 +215,8 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     document.documentElement.style.fontSize=Math.min(window.innerWidth/1920,window.innerHeight/1080)*100+'px';
   }
   function base(k){ return ps[k].getAttribute('data-tenue')?'foto tenue':'foto'; }
+  // QR pequeño en la esquina: en todas las páginas menos la del wifi, que ya lo tiene grande.
+  function mini(){ document.getElementById('mini').className=(!window.WIFI||n===1)?'no':''; }
   function ver(k){
     n=(k+ps.length)%ps.length;
     for(var j=0;j<ps.length;j++){
@@ -189,6 +224,7 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
       pts.children[j].className=j===n?'on':'';
       if(fotos[j]) fotos[j].className=base(j)+(j===n?' on':'');
     }
+    mini();
     var c=ps[n].getAttribute('data-credito')||'';
     document.querySelector('.velo').className='velo '+(ps[n].getAttribute('data-velo')||'');
     document.getElementById('marca').className=document.getElementById('hora').className=n===0?'no':'';
@@ -216,8 +252,9 @@ h2+.en{font-size:.46rem;margin-top:.1rem}
     c.appendChild(dato('Red','Network',w.red)); c.appendChild(dato('Clave','Password',w.clave));
     for(y=0;y<w.qr.length;y++) for(x=0;x<w.qr.length;x++) if(w.qr[y].charAt(x)==='1') r+='M'+(x+4)+' '+(y+4)+'h1v1h-1z';
     q=w.qr.length+8; p=document.createElement('div'); p.id='qr';
-    p.innerHTML='<svg viewBox="0 0 '+q+' '+q+'" shape-rendering="crispEdges"><path fill="#000" d="'+r+'"/></svg>';
-    c.parentNode.appendChild(p);
+    r='<svg viewBox="0 0 '+q+' '+q+'" shape-rendering="crispEdges"><path fill="#000" d="'+r+'"/></svg>';
+    p.innerHTML=r; c.parentNode.appendChild(p);
+    document.getElementById('mini').innerHTML='Wifi'+r; mini();
   }
   function bytes(b){ var s=atob(b), r=new Uint8Array(s.length), j; for(j=0;j<s.length;j++) r[j]=s.charCodeAt(j); return r; }
   // Versión publicada: el wifi viene cifrado y el código va en el enlace (#Nombre/codigo). El televisor lo recuerda.
