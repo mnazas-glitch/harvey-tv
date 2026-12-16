@@ -1,6 +1,6 @@
 # Créditos de las fotos
 
-casa, patio, sala, jardin y cocina: fotos propias, del anuncio de Harvey House.
+casa, sala, jardin, cocina, comedor y recamara: fotos propias, del anuncio de Harvey House.
 pameda, amanecer y arbol: fotos del anfitrión, enviadas el 16-dic-2026.
 Las demás son de Wikimedia Commons, recortadas a 16:9 y con ajuste de tono y luz.
 
